@@ -2,6 +2,7 @@
 curl --http1.1 -L \
     --retry 5 \
     --retry-all-errors \
+    --create-dirs \
     -C - \
     -o ref/nervous_shark.fna.gz \
     "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/988/281/185/GCA_988281185.1_Carcharhinus_cautus_haplotype_2_assembly/GCA_988281185.1_Carcharhinus_cautus_haplotype_2_assembly_genomic.fna.gz"
